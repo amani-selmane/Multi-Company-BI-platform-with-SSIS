@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="(local).ODS Stage"
+  DTS:DTSID="{059D5D4A-4027-45B5-B606-69512BF7334D}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=(local);Initial Catalog=ODS Stage;Provider=SQLOLEDB.1;Integrated Security=SSPI;Application Name=SSIS-Integration Services Projet stage-{059D5D4A-4027-45B5-B606-69512BF7334D}(local).ODS Stage;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

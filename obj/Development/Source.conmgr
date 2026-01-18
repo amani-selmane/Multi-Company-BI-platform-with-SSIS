@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="Source"
+  DTS:DTSID="{32913094-46C9-4202-ADE5-9641467E6DD0}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=197.13.22.4\bi2021;User ID=Amani;Initial Catalog=NAV_SCIAS;Provider=SQLOLEDB.1;Persist Security Info=True;Auto Translate=False;Application Name=SSIS-Integration Services Projet stage-{32913094-46C9-4202-ADE5-9641467E6DD0}197.13.22.4\bi2021.Amani;">
+      <DTS:Password
+        DTS:Name="Password"
+        Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAyLACgqc8CUGnjutOB+czegAAAAACAAAAAAAQZgAAAAEAACAAAADaPslbHeb+0JM/w3U8XATcJ7YqYoyIykAPaWaQzuy/jwAAAAAOgAAAAAIAACAAAABab3PGiE5QCMGJcco4wzxOuaNAne/2rMvaHc9d0Kd084AAAADh+TACMPdZHREEqT0cPmaZM9fotLpyTGF9Vnhqq4zk8RK+v/w7D2jsP1uvjNg0AnlqlgvgMT28p9e1Ve0IUsK68SJJW3ofJDGAYP/EVBqNONQg4IlW3OIJ4aoLtqcxmv/vMXfzycelrR2IilV3HvwdK5LvkR/Cznroq8eDJPKdr0AAAAA+cfrTDfooM5QKrMW2JO74j2rdon7wjdZ6El2GAtjn2W6Oc9D8OGRv0F8bausDBwFUCJBlVgDYOkXCfXXIyDnQ</DTS:Password>
+    </DTS:ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
